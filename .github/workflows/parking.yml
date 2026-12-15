@@ -23,7 +23,7 @@ jobs:
       - run: python -m unittest -v
 
   deploy:
-    if: github.event_name == 'push' && github.ref == 'refs/head/master'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
     needs: test
     runs-on: ubuntu-24.04
     concurrency:
